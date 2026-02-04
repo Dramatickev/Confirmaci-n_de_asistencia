@@ -2,6 +2,11 @@
 __pycache__/
 *.py[codz]
 *$py.class
+.venv/
+__pycache__/
+*.pyc 
+credentials.json
+attendees.xlsx
 
 # C extensions
 *.so
